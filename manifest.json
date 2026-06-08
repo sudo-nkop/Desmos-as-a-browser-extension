@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Desmos Side Panel",
+  "version": "1.0.0",
+  "description": "Desmos graphing calculator as a browser side panel — open from the toolbar and calculate anything.",
+  "permissions": ["sidePanel"],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Desmos Calculator",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
